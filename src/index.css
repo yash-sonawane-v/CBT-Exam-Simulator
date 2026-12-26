@@ -1,0 +1,67 @@
+@import "tailwindcss";
+@import "katex/dist/katex.min.css";
+
+@layer base {
+  body {
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+
+  .font-mono-code {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  }
+}
+
+/* Custom TCS iON / Digialm CBT Palette Shapes */
+.cbt-shape-answered {
+  clip-path: polygon(18% 0%, 82% 0%, 100% 35%, 100% 100%, 0% 100%, 0% 35%);
+  background-color: #4cae4c;
+  color: #ffffff;
+  border: 1px solid #3d8b3d;
+}
+
+.cbt-shape-not-answered {
+  clip-path: polygon(0% 0%, 100% 0%, 100% 68%, 80% 100%, 20% 100%, 0% 68%);
+  background-color: #d9534f;
+  color: #ffffff;
+  border: 1px solid #c9302c;
+}
+
+.cbt-shape-not-visited {
+  background-color: #f3f4f6;
+  color: #1f2937;
+  border: 1px solid #bdbdbd;
+  border-radius: 4px;
+}
+
+.cbt-shape-marked {
+  background-color: #70429c;
+  color: #ffffff;
+  border-radius: 9999px;
+  border: 1px solid #5a3280;
+}
+
+.cbt-shape-answered-marked {
+  background-color: #70429c;
+  color: #ffffff;
+  border-radius: 9999px;
+  border: 1px solid #5a3280;
+  position: relative;
+}
+
+.cbt-scrollbar::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.cbt-scrollbar::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+.cbt-scrollbar::-webkit-scrollbar-thumb {
+  background: #94a3b8;
+  border-radius: 4px;
+}
+
+.cbt-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}
